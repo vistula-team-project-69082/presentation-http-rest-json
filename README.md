@@ -13,14 +13,25 @@
 ## Links
 
 - **GitHub repository:** https://github.com/vistula-team-project-69082/presentation-http-rest-json
-- **YouTube recording:** YOUTUBE_LINK
+- **YouTube recording (playlist, 5 parts, ~53 minutes in total):** https://www.youtube.com/playlist?list=PLF8ZBCExGNGE
 - **PowerPoint (editable, with full speaker notes):** [presentation.pptx](presentation.pptx) – https://github.com/vistula-team-project-69082/presentation-http-rest-json/blob/main/presentation.pptx
+- **PDF (viewing copy):** [presentation.pdf](presentation.pdf)
 
 ## Description
 
 This presentation explains how clients and servers communicate on the web. It starts with the client–server model and the anatomy of a URL, then explains HTTP in detail (requests, responses, methods, status codes, headers, HTTPS, statelessness). After that it introduces REST as an architectural style and shows how to design REST endpoints, and it explains JSON as the data format of REST APIs. The last part puts everything together with a full client/server flow (creating a customer), `fetch()` code, error handling on the server and in the client, testing tools and best practices.
 
 The video uses AI-generated narration (allowed by the assignment). The narration matches the speaker notes in `presentation.pptx`.
+
+Because YouTube limits unverified uploads to 15 minutes, the recording is published as **one unlisted playlist with five parts** (total ≈ 53 minutes):
+
+| Part | Content | Slides | Length |
+|---|---|---|---|
+| 1 | Introduction, client and server, URLs | 1–9 | 9:34 |
+| 2 | HTTP | 10–20 | 14:38 |
+| 3 | REST | 21–28 | 10:43 |
+| 4 | JSON | 29–33 | 5:46 |
+| 5 | Putting it together, summary, references | 34–43 | 12:29 |
 
 ## Learning objectives
 
